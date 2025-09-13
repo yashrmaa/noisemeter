@@ -2,7 +2,19 @@
 
 A privacy-first noise pollution monitoring app for iOS that converts abstract decibel readings into concrete health impacts for users in India.
 
-<img width="300" alt="NoiseMeter App Screenshot" src="https://github.com/yashrmaa/noisemeter/assets/placeholder/app-screenshot.png">
+## 📱 Screenshots
+
+<div align="center">
+
+### Real-Time Noise Monitoring Interface
+<img width="300" alt="NoiseMeter Main Interface" src="screenshots/Simulator Screenshot - iPhone 17 - 2025-09-13 at 11.18.42.png">
+
+### Health Impact Analysis & Details
+<img width="300" alt="Health Impact Calculations" src="screenshots/Simulator Screenshot - iPhone 17 - 2025-09-13 at 11.19.10.png">
+
+*Privacy-first noise monitoring with scientific health impact calculations*
+
+</div>
 
 ## 🌟 Features
 
