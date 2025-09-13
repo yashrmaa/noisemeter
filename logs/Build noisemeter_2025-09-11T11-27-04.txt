@@ -1,0 +1,76 @@
+
+Showing Recent Issues
+
+Build target noisemeter of project noisemeter with configuration Debug
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift (in target 'noisemeter' from project 'noisemeter')
+
+SwiftCompile normal arm64 /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift (in target 'noisemeter' from project 'noisemeter')
+    cd /Users/yash/code/projects/noisemeter/noisemeter
+    
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: warning: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+    @Published var permissionStatus: AVAudioSession.RecordPermission = AVAudioSession.sharedInstance().recordPermission
+                                                                                                       ^
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ noisemeter (in target 'noisemeter' from project 'noisemeter')
+
+EmitSwiftModule normal arm64 (in target 'noisemeter' from project 'noisemeter')
+    cd /Users/yash/code/projects/noisemeter/noisemeter
+    
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: warning: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+    @Published var permissionStatus: AVAudioSession.RecordPermission = AVAudioSession.sharedInstance().recordPermission
+                                                                                                       ^
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+
+SwiftCompile normal arm64 Compiling\ AudioEngine.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift (in target 'noisemeter' from project 'noisemeter')
+
+SwiftCompile normal arm64 /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift (in target 'noisemeter' from project 'noisemeter')
+    cd /Users/yash/code/projects/noisemeter/noisemeter
+    
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: warning: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+    @Published var permissionStatus: AVAudioSession.RecordPermission = AVAudioSession.sharedInstance().recordPermission
+                                                                                                       ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:57:22: warning: 'requestRecordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+        audioSession.requestRecordPermission { [weak self] granted in
+                     ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:53: warning: 'granted' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.granted'
+                self?.permissionStatus = granted ? .granted : .denied
+                                                    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:53: note: use 'AVAudioApplication.recordPermission.granted' instead
+                self?.permissionStatus = granted ? .granted : .denied
+                                                    ^~~~~~~
+                                                    AVAudioApplication.recordPermission.granted
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:64: warning: 'denied' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.denied'
+                self?.permissionStatus = granted ? .granted : .denied
+                                                               ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:64: note: use 'AVAudioApplication.recordPermission.denied' instead
+                self?.permissionStatus = granted ? .granted : .denied
+                                                               ^~~~~~
+                                                               AVAudioApplication.recordPermission.denied
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:77:36: warning: 'granted' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.granted'
+        guard permissionStatus == .granted else {
+                                   ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:77:36: note: use 'AVAudioApplication.recordPermission.granted' instead
+        guard permissionStatus == .granted else {
+                                   ^~~~~~~
+                                   AVAudioApplication.recordPermission.granted
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:11:104: 'recordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication recordPermission
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:57:22: 'requestRecordPermission' was deprecated in iOS 17.0: Please use AVAudioApplication requestRecordPermissionWithCompletionHandler
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:53: 'granted' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.granted'
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:59:64: 'denied' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.denied'
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift:77:36: 'granted' was deprecated in iOS 17.0: renamed to 'AVAudioApplication.recordPermission.granted'
+
+
+
+Build succeeded    9/11/25, 11:27 AM    1.9 seconds

@@ -1,0 +1,39 @@
+
+Showing Recent Errors Only
+
+Prepare build
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.o'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.o'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.stringsdata'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.stringsdata'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.swiftconstvalues'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+error: Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.swiftconstvalues'
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+    note: Target 'noisemeter' (project 'noisemeter') has Swift tasks not blocking downstream targets
+
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.o'
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.o'
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.stringsdata'
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.stringsdata'
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataProperties.swiftconstvalues'
+
+Multiple commands produce '/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/NoiseRecord+CoreDataClass.swiftconstvalues'
+
+
+
+Build failed    9/11/25, 9:50 AM    0.1 seconds

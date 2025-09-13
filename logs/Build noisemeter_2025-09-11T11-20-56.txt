@@ -1,0 +1,92 @@
+
+Showing Recent Issues
+
+Build target noisemeter of project noisemeter with configuration Debug
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift (in target 'noisemeter' from project 'noisemeter')
+
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/SyncSettingsView.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/AudioEngine.swift -primary-file /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/DeviceCalibration.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/HealthCalculator.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/HealthImpact.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/HealthImpactView.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/LocationManager.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/MetadataSyncManager.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/NoiseMeteriOSApp.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/NotificationManager.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/PersistenceController.swift /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ReportGenerator.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/CoreDataGenerated/NoiseDataModel/NoiseRecord+CoreDataClass.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/CoreDataGenerated/NoiseDataModel/NoiseRecord+CoreDataProperties.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/CoreDataGenerated/NoiseDataModel/DailyExposureSummary+CoreDataClass.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/CoreDataGenerated/NoiseDataModel/DailyExposureSummary+CoreDataProperties.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/CoreDataGenerated/NoiseDataModel/NoiseDataModel+CoreDataModel.swift /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/GeneratedAssetSymbols.swift -emit-dependencies-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.d -emit-const-values-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.swiftconstvalues -emit-reference-dependencies-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.swiftdeps -serialize-diagnostics-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.dia -emit-localized-strings -emit-localized-strings-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64 -target arm64-apple-ios18.5-simulator -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -I /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Products/Debug-iphonesimulator -F /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Products/Debug-iphonesimulator -no-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -module-cache-path /Users/yash/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -profile-generate -profile-coverage-mapping -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/noisemeter_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/yash/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/yash/code/projects/noisemeter/noisemeter -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -enable-anonymous-context-mangled-names -file-compilation-dir /Users/yash/code/projects/noisemeter/noisemeter -Xcc -ivfsstatcache -Xcc /Users/yash/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/noisemeter-generated-files.hmap -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/noisemeter-own-target-headers.hmap -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/noisemeter-all-target-headers.hmap -Xcc -iquote -Xcc /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/noisemeter-project-headers.hmap -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources-normal/arm64 -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources/arm64 -Xcc -I/Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/DerivedSources -Xcc -DDEBUG\=1 -module-name noisemeter -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphonesimulator18.5 -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -o /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Build/Intermediates.noindex/noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.o -index-unit-output-path /noisemeter.build/Debug-iphonesimulator/noisemeter.build/Objects-normal/arm64/ContentView.o -index-store-path /Users/yash/Library/Developer/Xcode/DerivedData/noisemeter-cwewgzlcqnjoslezyokuijuomltz/Index.noindex/DataStore -index-system-modules
+
+SwiftCompile normal arm64 /Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift (in target 'noisemeter' from project 'noisemeter')
+    cd /Users/yash/code/projects/noisemeter/noisemeter
+    
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:156:5: error: attribute 'private' can only be used in a non-local scope
+    private func updateDisplayedDecibels(_ newValue: Float) {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:190:5: error: attribute 'private' can only be used in a non-local scope
+    private func formatDbReading(_ db: Float) -> String {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:195:5: error: attribute 'private' can only be used in a non-local scope
+    private func getDecibelColor(_ db: Float) -> Color {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:205:5: error: attribute 'private' can only be used in a non-local scope
+    private func getNoiseStatus(_ db: Float) -> String {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:221:5: error: attribute 'private' can only be used in a non-local scope
+    private func getNoiseComparison(_ db: Float) -> String {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:235:5: error: attribute 'private' can only be used in a non-local scope
+    private func toggleRecording() {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:244:5: error: attribute 'private' can only be used in a non-local scope
+    private func shareReport() {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:264:5: error: attribute 'private' can only be used in a non-local scope
+    private func getLocationString() -> String {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:273:5: error: attribute 'private' can only be used in a non-local scope
+    private func verifyPrivacy() {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:286:5: error: attribute 'private' can only be used in a non-local scope
+    private func showPrivacyAlert(title: String, message: String, isSuccess: Bool) {
+    ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:301:2: error: expected '}' at end of brace statement
+}
+ ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:17:25: note: to match this opening '{'
+    var body: some View {
+                        ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:301:2: error: expected '}' in struct
+}
+ ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:4:26: note: to match this opening '{'
+struct ContentView: View {
+                         ^
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:297:8: error: closure containing a declaration cannot be used with result builder 'ViewBuilder'
+struct ContentView_Previews: PreviewProvider {
+       ^
+SwiftUICore.ViewBuilder:2:30: note: struct 'ViewBuilder' declared here
+@resultBuilder public struct ViewBuilder {
+                             ^
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:156:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:190:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:195:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:205:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:221:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:235:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:244:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:264:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:273:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:286:5: Attribute 'private' can only be used in a non-local scope
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:301:2: Expected '}' at end of brace statement
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:301:2: Expected '}' in struct
+
+/Users/yash/code/projects/noisemeter/noisemeter/noisemeter/ContentView.swift:297:8: Closure containing a declaration cannot be used with result builder 'ViewBuilder'
+
+
+
+Build failed    9/11/25, 11:20 AM    0.8 seconds
